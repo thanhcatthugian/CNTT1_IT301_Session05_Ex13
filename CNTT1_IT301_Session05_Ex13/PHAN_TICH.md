@@ -76,25 +76,7 @@ Chọn Giải pháp 2 (busiest_window_v2) cho hàm window_message vì cho kết 
 
 | Khung | Giải pháp 1: tổng, số phép cộng | Giải pháp 2: tổng, số phép cộng |
 |---|---|---|
-| Khung 0: [12, 8, 5] (từ giờ 0)| Tổng = 12 + 8 + 5 = 25
+| Khung 0: [12, 8, 5] (từ giờ 0)| Tổng = 12 + 8 + 5 = 25, Số phép cộng: 2 (cộng 3 số đầu tiên)| Tổng = 12 + 8 + 5 = 25, Số phép tính: 2 phép cộng|
 
-
-Số phép cộng: 2 (cộng 3 số đầu tiên)| Tổng = 12 + 8 + 5 = 25
-
-
-Số phép tính: 2 phép cộng|
-
-| Khung 1: [8, 5, 4] (từ giờ 1)| Tổng = 8 + 5 + 4 = 17
-
-
-Số phép cộng: 2 (cắt trips[1:4] và cộng lại từ đầu)| Tổng = 25 + 4 - 12 = 17
-
-
-Số phép tính: 2 (1 phép cộng 4, 1 phép trừ 12)|
-| Khung 2: [5, 4, 6] (từ giờ 2)| Tổng = 5 + 4 + 6 = 15
-
-
-Số phép cộng: 2 (cắt trips[2:5] và cộng lại từ đầu)| Tổng = 17 + 6 - 8 = 15
-
-
-Số phép tính: 2 (1 phép cộng 6, 1 phép trừ 8)|
+| Khung 1: [8, 5, 4] (từ giờ 1)| Tổng = 8 + 5 + 4 = 17, Số phép cộng: 2 (cắt trips[1:4] và cộng lại từ đầu)| Tổng = 25 + 4 - 12 = 17, Số phép tính: 2 (1 phép cộng 4, 1 phép trừ 12)|
+| Khung 2: [5, 4, 6] (từ giờ 2)| Tổng = 5 + 4 + 6 = 15, Số phép cộng: 2 (cắt trips[2:5] và cộng lại từ đầu)| Tổng = 17 + 6 - 8 = 15, Số phép tính: 2 (1 phép cộng 6, 1 phép trừ 8)|
