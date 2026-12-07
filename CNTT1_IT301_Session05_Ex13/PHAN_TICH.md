@@ -30,6 +30,7 @@ HÀM busiest_window_v1(trips, k):
             total <- current
             start <- i
     TRẢ VỀ (start, total)
+```
 ## 3. Giải pháp 2
 
 Ý tưởng:
